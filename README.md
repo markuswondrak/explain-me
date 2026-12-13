@@ -50,6 +50,4 @@ Alternatively, copy the entire [skills/explain-plan](skills/explain-plan/) direc
 
 With no explicit source, the agent checks `SPECIFY_FEATURE_DIRECTORY`, then `.specify/feature.json`. A missing or ambiguous selection needs clarification. Reviews of Spec Kit features default to `.specify/extensions/.cache/explain/<feature-slug>/plan.html`. Other reviews go beside the document as `<plan-stem>-explained.html`.
 
-**Upgrading from 1.x:** The old configuration files, automatic language selection and layout/theme settings no longer apply. Use explicit request options instead. Existing source documents and previously generated reviews are not migrated.
-
 [MIT license](LICENSE)
