@@ -6,7 +6,7 @@ Turn an implementation plan into a single offline HTML document you can review b
 
 ## What the review shows
 
-**What changes and why?** Start with the intended outcome, the problem it solves and what stays the same.
+**What changes and why?** Start with plain-language context, concrete before-and-after walkthroughs of each distinct problem or behavioral change, and what stays the same.
 
 **How does it work?** For changes spanning multiple parts, a diagram shows which parts are added, changed, reused or removed and how they interact. Where the source supports it, explore alternatives, compare snippets and see how a choice affects the result.
 
