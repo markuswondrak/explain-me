@@ -1,0 +1,12 @@
+.git/
+.github/
+.specify/
+.specify-dev/
+.agents/
+docs/
+preview/
+examples/
+tests/
+skills/explain-plan/SKILL.md
+README.md
+.DS_Store

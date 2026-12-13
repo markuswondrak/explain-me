@@ -1,0 +1,36 @@
+schema_version: "1.0"
+
+extension:
+  id: "explain"
+  name: "Visual Plan Explainer"
+  version: "2.0.0"
+  description: "Turn an implementation plan into an offline visual review of the goal, architecture and work."
+  category: "visualization"
+  effect: "read-write"
+  author: "Markus Wondrak"
+  repository: "https://github.com/markuswondrak/explain-me"
+  license: "MIT"
+
+requires:
+  speckit_version: ">=1.0.13"
+
+provides:
+  commands:
+    - name: "speckit.explain.plan"
+      file: "commands/speckit.explain.plan.md"
+      description: "Explain a plan visually before implementation."
+      resources:
+        - "skills/explain-plan/references/explain-plan.md"
+        - "skills/explain-plan/templates/review.html"
+
+hooks:
+  after_plan:
+    command: "speckit.explain.plan"
+    optional: true
+    priority: 20
+    prompt: "Review the proposed change and its architecture visually?"
+
+tags:
+  - "visualization"
+  - "architecture"
+  - "plan"
