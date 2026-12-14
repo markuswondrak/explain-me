@@ -2,9 +2,9 @@ schema_version: "1.0"
 
 extension:
   id: "explain"
-  name: "Visual Plan Explainer"
-  version: "2.1.0"
-  description: "Turn an implementation plan into an offline visual review of the goal, architecture and work."
+  name: "Visual Plan and Concept Explainer"
+  version: "2.2.0"
+  description: "Explain implementation plans and concepts in offline visual HTML pages."
   category: "visualization"
   effect: "read-write"
   author: "Markus Wondrak"
@@ -22,6 +22,12 @@ provides:
       resources:
         - "skills/explain-plan/references/explain-plan.md"
         - "skills/explain-plan/templates/review.html"
+    - name: "speckit.explain.concept"
+      file: "commands/speckit.explain.concept.md"
+      description: "Explain an agreed concept in a concise visual page."
+      resources:
+        - "skills/explain-concept/references/explain-concept.md"
+        - "skills/explain-concept/templates/review.html"
 
 hooks:
   after_plan:
@@ -34,3 +40,4 @@ tags:
   - "visualization"
   - "architecture"
   - "plan"
+  - "concept"
