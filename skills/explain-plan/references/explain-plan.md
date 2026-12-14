@@ -19,7 +19,7 @@ Start with the problem. For each topic, ask what the reader would otherwise have
 
 ## Deliver one offline HTML file
 
-Fill `{{LANG}}`, `{{TITLE}}` and `{{CONTENT}}` in the bundled template. Keep the takeaway visible without interaction. Give diagrams a text equivalent and don't rely on color alone.
+Fill `{{LANG}}`, `{{TITLE}}` and `{{CONTENT}}` in the bundled template. Look for the project's own style definitions first, such as a style guide, design tokens or brand rules in its documentation, agent instructions or skills. Adapt the `:root` tokens and page-specific rules when they exist; use the template's default style only when the project defines none. Keep the template metadata and security policy. Keep the takeaway visible without interaction. Give diagrams a text equivalent and don't rely on color alone.
 
 Escape source text and attribute values; never render source markup or active source URLs. Use local styles and internal anchors only. No scripts, remote assets, submitting forms, sensitive values or machine-specific absolute paths in the HTML.
 

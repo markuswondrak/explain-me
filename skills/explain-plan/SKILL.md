@@ -1,10 +1,10 @@
 ---
 name: explain-plan
-description: Turn an implementation plan or design document into an offline visual HTML review. Use when someone wants to understand a proposed change, its architecture and its implementation before coding.
+description: Turn an implementation plan into an offline visual HTML review of the goal, architecture and work.
 license: MIT
 metadata:
   author: Markus Wondrak
-  version: "2.0.0"
+  version: "2.2.0"
 ---
 
 # Explain a plan
