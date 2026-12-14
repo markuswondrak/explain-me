@@ -3,7 +3,7 @@ schema_version: "1.0"
 extension:
   id: "explain"
   name: "Visual Plan Explainer"
-  version: "2.0.0"
+  version: "2.1.0"
   description: "Turn an implementation plan into an offline visual review of the goal, architecture and work."
   category: "visualization"
   effect: "read-write"
