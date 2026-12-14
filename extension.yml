@@ -3,7 +3,7 @@ schema_version: "1.0"
 extension:
   id: "explain"
   name: "Visual Plan and Concept Explainer"
-  version: "2.2.0"
+  version: "2.2.1"
   description: "Explain implementation plans and concepts in offline visual HTML pages."
   category: "visualization"
   effect: "read-write"

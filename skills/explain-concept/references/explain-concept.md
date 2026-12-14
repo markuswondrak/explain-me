@@ -2,6 +2,8 @@
 
 Make the idea understandable at a glance. Show the outcome, how it works, what is reused or newly built, who owns it, and one concrete example. Do not turn a concept into a delivery plan or implementation design.
 
+Use short code, API request/response or configuration snippets when they make the idea easier to grasp. Keep only the lines needed to explain it, not a full implementation. Cite existing excerpts by source and label proposed examples or pseudocode; do not present illustrative code as implemented or verified.
+
 ## Agree the concept first
 
 Before creating HTML, present a short text draft with:

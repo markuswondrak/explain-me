@@ -4,7 +4,7 @@ description: Turn an implementation plan into an offline visual HTML review of t
 license: MIT
 metadata:
   author: Markus Wondrak
-  version: "2.2.0"
+  version: "2.2.1"
 ---
 
 # Explain a plan

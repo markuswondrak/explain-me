@@ -15,7 +15,7 @@ Explain plans and concepts as separate, single-file offline HTML pages. Use the 
 
 For concepts, the agent agrees a concise text draft with the user before creating HTML. Resolved points become statements; unresolved points stay visible; out-of-scope topics are omitted.
 
-For each topic, the agent considers what a visual would make easier to understand. It might draw a relationship, annotate an example or use a sentence when that is clearer. There is no fixed layout or diagram quota. The document needs no server, JavaScript or external assets. It follows the project's style definitions when there are any and uses the built-in style otherwise. Source documents stay untouched.
+For each topic, the agent considers what a visual would make easier to understand. It might draw a relationship, show a short code or API snippet, annotate an example or use a sentence when that is clearer. There is no fixed layout or diagram quota. The document needs no server, JavaScript or external assets. It follows the project's style definitions when there are any and uses the built-in style otherwise. Source documents stay untouched.
 
 ## Install
 
