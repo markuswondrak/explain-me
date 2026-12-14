@@ -6,13 +6,13 @@ Turn an implementation plan into a single offline HTML document you can review b
 
 ## What the review shows
 
-**What changes and why?** Start with plain-language context, concrete before-and-after walkthroughs of each distinct problem or behavioral change, and what stays the same.
+**What changes and why?** See what happens today, why it matters and what would be different. A small sketch can make the problem clear before you get to the proposed solution.
 
-**How does it work?** For changes spanning multiple parts, a diagram shows which parts are added, changed, reused or removed and how they interact. Where the source supports it, explore alternatives, compare snippets and see how a choice affects the result.
+**How does it work?** See how the affected parts interact, which ones change and which stay the same. Where the source supports it, explore alternatives, compare snippets and see how a choice affects the result.
 
 **How will it be built?** Inspect the work, dependencies, checks and unresolved decisions. The explanation distinguishes the design from the order of implementation. It flags missing information rather than inventing a sequence.
 
-The agent chooses the visuals from the source material. There is no fixed page layout or required chapter count. The document needs no server, JavaScript or external assets. The original plan stays untouched.
+For each topic, the agent considers what a visual would make easier to understand. It might draw a relationship, annotate an example or use a sentence when that is clearer. There is no fixed layout or diagram quota. The document needs no server, JavaScript or external assets. The original plan stays untouched.
 
 ## Install
 
