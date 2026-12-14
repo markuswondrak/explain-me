@@ -4,6 +4,8 @@ Make the point visible. Use words for what the reader can't see, not to repeat w
 
 Start with the problem. For each topic, ask what the reader would otherwise have to piece together. `Booking A → seat 12A ← Booking B` shows a conflict at a glance; two booking records leave the comparison to the reader. Choose the simplest form that carries the point. Omit sections that don't help the reader judge the proposal.
 
+Use short code snippets when they clarify a mechanism or change better than prose or a diagram. Keep only the relevant lines; cite existing code by file and symbol or line range, and label proposed code or pseudocode. Use before/after snippets when the difference matters.
+
 ## Ground the review
 
 - Explain the proposal; don't implement or approve it. Read the selected source, same-feature `spec.md` and `tasks.md` if present, and relevant contracts. Don't import tasks from another feature.

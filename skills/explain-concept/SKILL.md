@@ -4,7 +4,7 @@ description: Turn an agreed concept into an offline visual HTML page that shows 
 license: MIT
 metadata:
   author: Markus Wondrak
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Explain a concept
