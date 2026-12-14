@@ -9,8 +9,4 @@ metadata:
 
 # Explain a plan
 
-Use the user's selected plan and review preferences. No Spec Kit installation is needed.
-
-Read and follow [the review instructions](references/explain-plan.md) before composing the document. Use [the HTML base](templates/review.html) for presentation. Resolve both files relative to this skill directory, not the project being reviewed. If either is missing, report the incomplete installation rather than substituting another template.
-
-Return the review link and the main takeaway. Do not implement the plan.
+Follow [Show, don't tell](references/explain-plan.md) and use the [HTML base](templates/review.html). Both paths are relative to this skill directory. If either file is missing, report the incomplete installation.
